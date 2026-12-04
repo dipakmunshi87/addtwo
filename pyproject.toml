@@ -20,3 +20,5 @@ files = ["src", "tests"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
